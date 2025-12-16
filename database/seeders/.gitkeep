@@ -1,0 +1,4 @@
+# هذا المجلد يحتوي على seeders (البيانات الأولية)
+# يمكنك إنشاء seeders باستخدام:
+# npx sequelize-cli seed:generate --name demo-user
+
